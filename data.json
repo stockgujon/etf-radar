@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T21:16:07.613Z",
+ "asOf": "2026-12-07T09:44:39.170Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -9,8 +9,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 11.91,
-   "closeDate": "2026-12-04",
+   "price": 11,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.12,
     "exDate": "2026-11-06"
@@ -24,7 +24,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 6.045340050377834,
+   "annualizedYield": 6.545454545454545,
    "yieldBasis": "下次已公告配息",
    "aumBillionTwd": 303,
    "hasIncomeEqualization": true,
@@ -37,8 +37,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 6.89,
-   "closeDate": "2026-12-04",
+   "price": 6.37,
+   "closeDate": "2026-12-07",
    "latestDividend": null,
    "nextDividend": null,
    "nextDividendSource": null,
@@ -59,8 +59,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 48.22,
-   "closeDate": "2026-12-04",
+   "price": 46.57,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 1.72,
     "exDate": "2026-10-22"
@@ -71,7 +71,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 14.267938614682704,
+   "annualizedYield": 14.773459308567746,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 7557,
    "hasIncomeEqualization": true,
@@ -84,8 +84,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 38.76,
-   "closeDate": "2026-12-04",
+   "price": 38.48,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 1.6,
     "exDate": "2026-08-18"
@@ -96,7 +96,7 @@
    "frequency": "半年配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 2,
-   "annualizedYield": 8.25593395252838,
+   "annualizedYield": 8.316008316008316,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 67,
    "hasIncomeEqualization": false,
@@ -109,8 +109,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "美國",
-   "price": 25.75,
-   "closeDate": "2026-12-04",
+   "price": 26.06,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.68,
     "exDate": "2026-07-16"
@@ -121,7 +121,7 @@
    "frequency": "半年配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 2,
-   "annualizedYield": 5.281553398058253,
+   "annualizedYield": 5.218726016884114,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 2,
    "hasIncomeEqualization": false,
@@ -134,8 +134,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 59.55,
-   "closeDate": "2026-12-04",
+   "price": 58.9,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 1.25,
     "exDate": "2026-09-21"
@@ -145,11 +145,11 @@
     "exDate": "2026-12-21"
    },
    "nextDividendSource": "公告預估",
-   "nextDividendCarriedOver": true,
+   "nextDividendCarriedOver": false,
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.39630562552477,
+   "annualizedYield": 8.488964346349745,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 1001,
    "hasIncomeEqualization": true,
@@ -162,8 +162,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "美國",
-   "price": 13.79,
-   "closeDate": "2026-12-04",
+   "price": 13.69,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.141,
     "exDate": "2026-10-19"
@@ -174,7 +174,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 4.0899202320522114,
+   "annualizedYield": 4.119795471146822,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 16,
    "hasIncomeEqualization": false,
@@ -187,8 +187,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 26.29,
-   "closeDate": "2026-12-04",
+   "price": 25.41,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.11,
     "exDate": "2026-11-17"
@@ -202,7 +202,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 5.477367820464055,
+   "annualizedYield": 5.667060212514758,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 18,
    "hasIncomeEqualization": true,
@@ -215,8 +215,8 @@
    "issuer": "復華證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 86.1,
-   "closeDate": "2026-12-04",
+   "price": 84.35,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 1.828,
     "exDate": "2026-11-18"
@@ -227,7 +227,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.492450638792102,
+   "annualizedYield": 8.668642560758745,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 17,
    "hasIncomeEqualization": true,
@@ -240,8 +240,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "美國",
-   "price": 14.68,
-   "closeDate": "2026-12-04",
+   "price": 14.69,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.21,
     "exDate": "2026-11-20"
@@ -252,7 +252,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 5.722070844686648,
+   "annualizedYield": 5.718175629680054,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 2,
    "hasIncomeEqualization": false,
@@ -265,8 +265,8 @@
    "issuer": "國泰證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 29.26,
-   "closeDate": "2026-12-04",
+   "price": 28.38,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 1.25,
     "exDate": "2026-11-17"
@@ -277,7 +277,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 17.088174982911823,
+   "annualizedYield": 17.618040873854827,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 5934,
    "hasIncomeEqualization": true,
@@ -290,8 +290,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "中國",
-   "price": 15.05,
-   "closeDate": "2026-12-04",
+   "price": 15.09,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.55,
     "exDate": "2026-07-16"
@@ -302,7 +302,7 @@
    "frequency": "半年配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 2,
-   "annualizedYield": 7.308970099667775,
+   "annualizedYield": 7.289595758780649,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 269,
    "hasIncomeEqualization": true,
@@ -315,8 +315,8 @@
    "issuer": "富邦證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 16.97,
-   "closeDate": "2026-12-04",
+   "price": 16.47,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.075,
     "exDate": "2026-11-17"
@@ -326,11 +326,11 @@
     "exDate": "2026-12-16"
    },
    "nextDividendSource": "公告預估",
-   "nextDividendCarriedOver": true,
+   "nextDividendCarriedOver": false,
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 8.83912787271656,
+   "annualizedYield": 9.107468123861567,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 238,
    "hasIncomeEqualization": true,
@@ -343,8 +343,8 @@
    "issuer": "永豐證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 16.66,
-   "closeDate": "2026-12-04",
+   "price": 16.28,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.268,
     "exDate": "2026-10-27"
@@ -354,11 +354,11 @@
     "exDate": "2026-12-23"
    },
    "nextDividendSource": "公告預估",
-   "nextDividendCarriedOver": true,
+   "nextDividendCarriedOver": false,
    "frequency": "雙月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 6,
-   "annualizedYield": 9.65186074429772,
+   "annualizedYield": 9.877149877149877,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 25,
    "hasIncomeEqualization": true,
@@ -371,8 +371,8 @@
    "issuer": "凱基證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 29,
-   "closeDate": "2026-12-04",
+   "price": 28.28,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.6,
     "exDate": "2026-09-16"
@@ -382,11 +382,11 @@
     "exDate": "2026-12-16"
    },
    "nextDividendSource": "公告預估",
-   "nextDividendCarriedOver": true,
+   "nextDividendCarriedOver": false,
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.275862068965518,
+   "annualizedYield": 8.486562942008485,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 141,
    "hasIncomeEqualization": true,
@@ -399,8 +399,8 @@
    "issuer": "大華銀證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 30.31,
-   "closeDate": "2026-12-04",
+   "price": 29.29,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 1.75,
     "exDate": "2026-09-18"
@@ -414,7 +414,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 20.455295282085125,
+   "annualizedYield": 21.16763400477979,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 1506,
    "hasIncomeEqualization": true,
@@ -427,8 +427,8 @@
    "issuer": "群益證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 28.05,
-   "closeDate": "2026-12-04",
+   "price": 27.19,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 1.1,
     "exDate": "2026-09-16"
@@ -442,7 +442,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 17.825311942959,
+   "annualizedYield": 18.389113644722325,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 5725,
    "hasIncomeEqualization": true,
@@ -455,8 +455,8 @@
    "issuer": "復華證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 23.41,
-   "closeDate": "2026-12-04",
+   "price": 22.53,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.38,
     "exDate": "2026-11-18"
@@ -470,7 +470,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 19.478855190089707,
+   "annualizedYield": 20.239680426098534,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 1475,
    "hasIncomeEqualization": true,
@@ -483,8 +483,8 @@
    "issuer": "永豐證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 20.76,
-   "closeDate": "2026-12-04",
+   "price": 20.2,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.75,
     "exDate": "2026-11-24"
@@ -495,7 +495,7 @@
    "frequency": "雙月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 6,
-   "annualizedYield": 21.67630057803468,
+   "annualizedYield": 22.277227722772277,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 33,
    "hasIncomeEqualization": true,
@@ -508,8 +508,8 @@
    "issuer": "兆豐國際證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 15.31,
-   "closeDate": "2026-12-04",
+   "price": 15.03,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.23,
     "exDate": "2026-11-17"
@@ -520,7 +520,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 4,
-   "annualizedYield": 6.0091443500979755,
+   "annualizedYield": 6.121091151031272,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 15,
    "hasIncomeEqualization": true,
@@ -533,8 +533,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 25.91,
-   "closeDate": "2026-12-04",
+   "price": 25.32,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.5,
     "exDate": "2026-11-17"
@@ -548,7 +548,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 18.525665766113473,
+   "annualizedYield": 18.95734597156398,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 142,
    "hasIncomeEqualization": true,
@@ -561,8 +561,8 @@
    "issuer": "台新證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 18.65,
-   "closeDate": "2026-12-04",
+   "price": 17.97,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.16,
     "exDate": "2026-11-16"
@@ -572,11 +572,11 @@
     "exDate": "2026-12-15"
    },
    "nextDividendSource": "公告預估",
-   "nextDividendCarriedOver": true,
+   "nextDividendCarriedOver": false,
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 7.72117962466488,
+   "annualizedYield": 8.013355592654424,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 34,
    "hasIncomeEqualization": true,
@@ -589,8 +589,8 @@
    "issuer": "統一證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 21.4,
-   "closeDate": "2026-12-04",
+   "price": 20.8,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.15,
     "exDate": "2026-12-01"
@@ -601,7 +601,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 8.411214953271028,
+   "annualizedYield": 8.653846153846152,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 248,
    "hasIncomeEqualization": true,
@@ -614,8 +614,8 @@
    "issuer": "元大證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 11.41,
-   "closeDate": "2026-12-04",
+   "price": 11.11,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.06,
     "exDate": "2026-11-10"
@@ -629,7 +629,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 6.310254163014899,
+   "annualizedYield": 6.480648064806481,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 566,
    "hasIncomeEqualization": true,
@@ -642,8 +642,8 @@
    "issuer": "兆豐國際證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 18.05,
-   "closeDate": "2026-12-04",
+   "price": 17.68,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.35,
     "exDate": "2026-11-17"
@@ -657,7 +657,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 14.626038781163436,
+   "annualizedYield": 14.93212669683258,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 12,
    "hasIncomeEqualization": true,
@@ -670,8 +670,8 @@
    "issuer": "野村證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 18.8,
-   "closeDate": "2026-12-04",
+   "price": 18.31,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.109,
     "exDate": "2026-11-17"
@@ -685,7 +685,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 6.957446808510638,
+   "annualizedYield": 7.143637356635719,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 10,
    "hasIncomeEqualization": true,
@@ -698,8 +698,8 @@
    "issuer": "群益證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 12.95,
-   "closeDate": "2026-12-04",
+   "price": 12.39,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.058,
     "exDate": "2026-12-03"
@@ -710,7 +710,7 @@
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 5.374517374517375,
+   "annualizedYield": 5.6174334140435835,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 50,
    "hasIncomeEqualization": true,
@@ -723,8 +723,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "日本",
-   "price": 13.57,
-   "closeDate": "2026-12-04",
+   "price": 13.52,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.3,
     "exDate": "2026-10-19"
@@ -735,7 +735,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 8.843036109064112,
+   "annualizedYield": 8.875739644970414,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 5,
    "hasIncomeEqualization": true,
@@ -748,8 +748,8 @@
    "issuer": "富蘭克林華美證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 11.92,
-   "closeDate": "2026-12-04",
+   "price": 11.62,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.09,
     "exDate": "2026-11-17"
@@ -759,11 +759,11 @@
     "exDate": "2026-12-16"
    },
    "nextDividendSource": "公告預估",
-   "nextDividendCarriedOver": true,
+   "nextDividendCarriedOver": false,
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 6.040268456375839,
+   "annualizedYield": 6.196213425129088,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 92,
    "hasIncomeEqualization": true,
@@ -776,8 +776,8 @@
    "issuer": "台新證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 11.92,
-   "closeDate": "2026-12-04",
+   "price": 11.4,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.08,
     "exDate": "2026-11-16"
@@ -791,7 +791,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 2.013422818791946,
+   "annualizedYield": 2.1052631578947367,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 26,
    "hasIncomeEqualization": true,
@@ -804,8 +804,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "全球",
-   "price": 12.24,
-   "closeDate": "2026-12-04",
+   "price": 12.27,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.1,
     "exDate": "2026-11-17"
@@ -819,7 +819,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 9.803921568627452,
+   "annualizedYield": 9.779951100244501,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 16,
    "hasIncomeEqualization": true,
@@ -832,8 +832,8 @@
    "issuer": "中國信託證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "亞太",
-   "price": 13.1,
-   "closeDate": "2026-12-04",
+   "price": 12.99,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.2,
     "exDate": "2026-11-17"
@@ -847,7 +847,7 @@
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 7.328244274809161,
+   "annualizedYield": 7.390300230946882,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 14,
    "hasIncomeEqualization": true,
@@ -860,8 +860,8 @@
    "issuer": "野村證券投資信託股份有限公司",
    "region": "國外",
    "regionDetail": "日本",
-   "price": 22.43,
-   "closeDate": "2026-12-04",
+   "price": 22.45,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.22,
     "exDate": "2026-09-16"
@@ -875,7 +875,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 4,
-   "annualizedYield": 3.923316986179224,
+   "annualizedYield": 3.9198218262806237,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 3,
    "hasIncomeEqualization": true,
@@ -888,8 +888,8 @@
    "issuer": "安聯證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 12.6,
-   "closeDate": "2026-12-04",
+   "price": 12.02,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.473,
     "exDate": "2026-10-19"
@@ -900,7 +900,7 @@
    "frequency": "季配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 4,
-   "annualizedYield": 15.015873015873016,
+   "annualizedYield": 15.740432612312812,
    "yieldBasis": "最近一次配息",
    "aumBillionTwd": 92,
    "hasIncomeEqualization": true,
@@ -913,8 +913,8 @@
    "issuer": "野村證券投資信託股份有限公司",
    "region": "國內",
    "regionDetail": "國內成分證券",
-   "price": 8.89,
-   "closeDate": "2026-12-04",
+   "price": 8.34,
+   "closeDate": "2026-12-07",
    "latestDividend": {
     "amount": 0.29,
     "exDate": "2026-09-16"
@@ -928,7 +928,7 @@
    "frequency": "季配",
    "frequencyBasis": "官方公開說明書",
    "paymentsPerYear": 4,
-   "annualizedYield": 5.9392575928008995,
+   "annualizedYield": 6.330935251798561,
    "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 95,
    "hasIncomeEqualization": true,
