@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T13:35:35.158Z",
+ "asOf": "2026-12-23T15:44:28.744Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -26,7 +26,7 @@
    "paymentsPerYear": 12,
    "annualizedYield": 3.596403596403596,
    "yieldBasis": "下次配息（公告預估）",
-   "aumBillionTwd": 268,
+   "aumBillionTwd": 252,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00400A"
@@ -48,7 +48,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": null,
    "yieldBasis": null,
-   "aumBillionTwd": 174,
+   "aumBillionTwd": 164,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方基金名稱與公開資料",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00405A"
@@ -73,7 +73,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 15.523465703971118,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 7202,
+   "aumBillionTwd": 7091,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/0056"
@@ -148,7 +148,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 8.695652173913043,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 988,
+   "aumBillionTwd": 981,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00713"
@@ -223,7 +223,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 8.762133013780707,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 17,
+   "aumBillionTwd": 16,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00731"
@@ -273,7 +273,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 18.214936247723134,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 5787,
+   "aumBillionTwd": 5707,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00878"
@@ -298,7 +298,7 @@
    "paymentsPerYear": 2,
    "annualizedYield": 7.0063694267515935,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 263,
+   "aumBillionTwd": 268,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00882"
@@ -323,7 +323,7 @@
    "paymentsPerYear": 12,
    "annualizedYield": 9.124087591240876,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 233,
+   "aumBillionTwd": 230,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00900"
@@ -348,7 +348,7 @@
    "paymentsPerYear": 6,
    "annualizedYield": 10.190114068441066,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 25,
+   "aumBillionTwd": 24,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00907"
@@ -373,7 +373,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 8.676789587852495,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 135,
+   "aumBillionTwd": 133,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00915"
@@ -398,7 +398,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 22.60298942763398,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 1491,
+   "aumBillionTwd": 1474,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00918"
@@ -423,7 +423,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 19.327406262079627,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 5666,
+   "aumBillionTwd": 5622,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00919"
@@ -448,7 +448,7 @@
    "paymentsPerYear": 12,
    "annualizedYield": 19.921363040629096,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 1518,
+   "aumBillionTwd": 1488,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00929"
@@ -523,7 +523,7 @@
    "paymentsPerYear": 12,
    "annualizedYield": 18.53997682502897,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 145,
+   "aumBillionTwd": 144,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00934"
@@ -576,7 +576,7 @@
    "paymentsPerYear": 12,
    "annualizedYield": 8.880118401578688,
    "yieldBasis": "下次配息（公告預估）",
-   "aumBillionTwd": 238,
+   "aumBillionTwd": 236,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00939"
@@ -604,7 +604,7 @@
    "paymentsPerYear": 12,
    "annualizedYield": 6.371681415929204,
    "yieldBasis": "下次配息（公告預估）",
-   "aumBillionTwd": 566,
+   "aumBillionTwd": 558,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00940"
@@ -707,7 +707,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 8.982035928143713,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 4,
+   "aumBillionTwd": 5,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00956"
@@ -732,7 +732,7 @@
    "paymentsPerYear": 12,
    "annualizedYield": 5.940594059405941,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 92,
+   "aumBillionTwd": 91,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00961"
@@ -857,7 +857,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 16.611062335381913,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 86,
+   "aumBillionTwd": 83,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00984A"
@@ -882,7 +882,7 @@
    "paymentsPerYear": 4,
    "annualizedYield": 6.848249027237355,
    "yieldBasis": "最近一次配息",
-   "aumBillionTwd": 86,
+   "aumBillionTwd": 82,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
    "sourceUrl": "https://www.twse.com.tw/zh/ETFortune-institute/etfInfo/00999A"
