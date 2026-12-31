@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T07:53:39.677Z",
+ "asOf": "2026-12-31T14:19:13.208Z",
  "marketStatus": "收盤",
  "scope": "每次同步依證交所「高股息」與「高息低波動」主題分類重建，收錄該分類下的全部臺灣掛牌 ETF；再與證交所「國內成分證券 ETF」及「國內主動式 ETF」官方清單比對，標示每一檔的投資地區。",
  "etfs": [
@@ -93,14 +93,17 @@
     "amount": 1.6,
     "exDate": "2026-08-18"
    },
-   "nextDividend": null,
-   "nextDividendSource": null,
+   "nextDividend": {
+    "amount": 3.85,
+    "exDate": "2027-01-19"
+   },
+   "nextDividendSource": "公告預估",
    "nextDividendCarriedOver": false,
    "frequency": "半年配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 2,
-   "annualizedYield": 8.528784648187633,
-   "yieldBasis": "最近一次配息",
+   "annualizedYield": 20.52238805970149,
+   "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 66,
    "hasIncomeEqualization": false,
    "equalizationBasis": "官方收益分配條款",
@@ -193,14 +196,17 @@
     "amount": 0.12,
     "exDate": "2026-12-16"
    },
-   "nextDividend": null,
-   "nextDividendSource": null,
+   "nextDividend": {
+    "amount": 0.12,
+    "exDate": "2027-01-20"
+   },
+   "nextDividendSource": "公告預估",
    "nextDividendCarriedOver": false,
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
    "annualizedYield": 5.28440366972477,
-   "yieldBasis": "最近一次配息",
+   "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 18,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
@@ -318,14 +324,17 @@
     "amount": 0.125,
     "exDate": "2026-12-16"
    },
-   "nextDividend": null,
-   "nextDividendSource": null,
+   "nextDividend": {
+    "amount": 0.142,
+    "exDate": "2027-01-20"
+   },
+   "nextDividendSource": "公告預估",
    "nextDividendCarriedOver": false,
    "frequency": "月配",
    "frequencyBasis": "近次實際配息間隔",
    "paymentsPerYear": 12,
-   "annualizedYield": 8.886255924170616,
-   "yieldBasis": "最近一次配息",
+   "annualizedYield": 10.09478672985782,
+   "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 235,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
@@ -624,14 +633,17 @@
     "amount": 0.22,
     "exDate": "2026-12-16"
    },
-   "nextDividend": null,
-   "nextDividendSource": null,
+   "nextDividend": {
+    "amount": 0.25,
+    "exDate": "2027-01-19"
+   },
+   "nextDividendSource": "公告預估",
    "nextDividendCarriedOver": false,
    "frequency": "月配",
    "frequencyBasis": "官方收益分配條款",
    "paymentsPerYear": 12,
-   "annualizedYield": 13.483146067415733,
-   "yieldBasis": "最近一次配息",
+   "annualizedYield": 15.321756894790603,
+   "yieldBasis": "下次配息（公告預估）",
    "aumBillionTwd": 13,
    "hasIncomeEqualization": true,
    "equalizationBasis": "官方收益分配條款",
